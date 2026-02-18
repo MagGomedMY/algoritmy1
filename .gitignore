@@ -1,0 +1,12 @@
+*.exe
+*.o
+*.out
+*.dat
+*.bin
+*.txt
+build/
+.vscode/
+.idea/
+*.tmp
+Thumbs.db
+desktop.ini
